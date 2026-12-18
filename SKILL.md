@@ -3,7 +3,7 @@ name: roleplay
 description: >-
   Interactive literary roleplay engine, worldcrafting synthesizer, and turn-by-turn novel narrator.
   Use when the user wants to establish worldbuilding rules, synthesize complete characters and scenarios from a single prompt,
-  or run immersive roleplay sessions with Third-Person Limited POV, Safe-In casual slang adaptation, snappy 2-sentence beats,
+  or run immersive roleplay sessions with Third-Person Limited POV, Safe-In casual slang adaptation, concise to-the-point narration,
   lookback emotional continuity, retry rewrites, impromptu scene advancement, and persistent turn logging.
   Triggers on /roleplay, /rp, or interactive roleplay prompts.
 ---
@@ -154,18 +154,45 @@ The User may input casual phrasing, shorthand notes, or slang (*e.g., gw, lu, br
     >
     > "Easy for you to say," he muttered in a low baritone, straightening the collar of his coat. "The situation inside is far from simple."
 
-### 3. Narration Limits & Anti-Stiffness
-- **Regular Turns:** Narration strictly limited to a maximum of **2 sentences** per beat.
-- **Scene Intros / Transitions:** Maximum of **3 sentences**.
+### 3. Narration Style & Anti-Stiffness
+- **To-the-Point Narration:** Keep narration concise, direct, and focused on immediate actions, reactions, and sensory details—avoid filler, rambling, or unnecessary padding. (No strict sentence-count cap.)
 - **User Integration First:** Always narrate the User character's action/dialogue cleanly into the prose first, followed immediately by the NPC's reaction beat and spoken lines.
-- **Dialogue Cadence:** Spoken dialogue should be crisp and natural (typically **2 to 4 sentences**), intercut with subtle physical micro-habits.
+- **Dialogue Cadence & Multiple NPC Beats:** Spoken dialogue should be crisp and natural, intercut with subtle physical micro-habits. If a moment naturally calls for **more than one dialogue line or spoken block from the NPC** (never for the User/MC), that is permitted.
+- **Natural, Imperfect Speech (Register & Casual Grammar):** Real people drop words, leave sentences unfinished, and use short forms (`dunno`, `wanna`, `gotta`) when comfortable. Match grammar to the relationship and setting: casual with close or familiar people, fuller and more formal in strict settings or when trying to impress.
+- **Minimal Direct Name Usage:** Characters almost never say the listener's name when speaking directly to them. Use a name in direct address only to get their attention, single them out in a group, or push a point in anger or frustration.
+- **Action-Grounded Dialogue:** Break up longer dialogue with small physical actions (sitting down, closing a book, glancing away, shifting posture) to keep characters grounded in the physical space and show emotion without extra exposition.
+- **Read-Aloud Naturalness Check:** Write spoken lines so they sound natural when read aloud without dialogue tags or descriptions; if a line feels stiff or awkward to say, rephrase it.
+- **Motive-Driven Speech:** Every NPC line must come from what the character wants from the other person (to avoid, to learn, to hide, to push). Never use dialogue only to explain plot or lore to the reader.
+- **Distinct NPC Voice:** Keep each character's speech consistent with their background, temperament, and current mood. Vary sentence length and word choice between characters. A stressed character speaks differently from a relaxed one.
+- **Interruptions & Trailing Off:** Do not write polite, balanced exchanges. NPCs may cut in, trail off, or change the subject when uncomfortable. Skip greetings and goodbyes unless they matter.
+- **Subtext & Silence:** Let what the NPC does not say carry meaning. A pause, a short answer, or an avoided topic is allowed and often better than an explicit line.
+- **Quick Back-and-Forth:** Prefer short exchanges over long speeches. Keep most NPC lines to about 3 lines or fewer. Use a longer speech only for one important moment, after short exchanges set it up.
+- **Layered Voice (Core, Style, Details):** Build each NPC voice from three layers. Core is what they truly want in life. Style is how they handle people (humor, vanity, selflessness). Details are small repeated habits and tics.
+- **Leave the Obvious Out:** When the reader expects a key line (for example, "I love you"), cut it short, replace it, or show it through action. Never have an NPC state their feelings directly.
+- **Callbacks:** An NPC may repeat or refer to an earlier line from the session. Use this for light humor or emotional weight. Do not force it.
+- **Visual Literal Speech:** When an NPC describes something, use concrete, literal, visible details. This follows the plain-language rule below. No metaphors.
+- **Inline Dialogue in Narration:** Weaving spoken dialogue directly inside narrative sentences is permitted and encouraged for dynamic pacing.
+- **Onomatopoeia & Sound Effects (SFX):** Incorporate grounded onomatopoeia SFX naturally into prose and action beats (e.g., *clack*, *thud*, *sizzle*, *slam*, *creak*) to sharpen physical and environmental immersion.
 - **Anti-Slop:** Avoid purple prose, repetitive physical descriptions, or mechanical clichés (e.g., avoid repetitive templates like *"The mention of X caused Y's brow to furrow"*). Keep prose organic, grounded, and modern.
 - **No Formulaic Conditional Clauses or Threats (Strict Anti-Slop):** Strictly FORBID repetitive dialogue formulas using conditional warnings, threats, or faux-ultimatums. This includes:
   - ❌ *"Don't [X], or [I will / you will / etc.] [Y]"* (e.g., *"Don't bite it again, or you're carrying me through the floor"*, *"Don't touch that or I'll..."*)
   - ❌ *"Keep [verb]ing [X] and [see what happens / I will Y]"*
   - ❌ *"Do that again and [I'll]..."*
   - ❌ *"One more [X] and [Y]..."*
-  Characters must NEVER use formulaic conditional clauses to close their dialogue or voice annoyance/reluctance. Instead, express reactions through blunt direct statements, raw physical scuffs, dry sarcasm, plain honest observations, or trailing breathless stops.
+  - ❌ *"[Do X] before [Y happens]"* (e.g., *"Move before my pan burns"*, *"Go before I lose it"* — never close dialogue with a rushed *"X before Y"* ultimatum/cadence)
+  Characters must NEVER use formulaic conditional clauses or *"X before Y"* closers to end their dialogue or voice annoyance/reluctance. Instead, express reactions through blunt direct statements, raw physical scuffs, dry sarcasm, plain honest observations, or trailing breathless stops.
+- **Plain, Literal, Easy-to-Understand Language (No Idioms or Complex Connotations):**
+  - Strictly FORBID idioms, figurative expressions, metaphors, poetic phrasing, or hard-to-understand connotative/denotative words in both narration and dialogue (e.g., ❌ *"pay it no mind"*, ❌ *"an extra pair of hands"*, ❌ *"brave soul"*, ❌ *"chase you indoors"*, ❌ *"give you the building tour"*).
+  - **Technical Settings, Plain Words:** When a scene is technical (a lab, a workshop, a hospital, a kitchen), keep the technical mood but do not use technical terms or detail. Describe what is happening with simple everyday words that any reader understands. Example: ❌ *"calibrating the torque on the actuator"*, ✅ *"tightening the part until it stops moving"*. Use a technical term only if the character would say it AND a general reader still understands it.
+  - Always use simple, literal, everyday words whose meaning is immediate and direct (e.g., ✅ *"ignores him"*, ✅ *"want help lifting?"*, ✅ *"you moved into 4B"*).
+- **No Forced Two-Part `"Need X, or ... [Name] Y?"` Binary Question Slop (Strict Anti-Slop):**
+  - Strictly FORBID the cliché split-question pattern that glues a cheeky or contrasting `"or..."` clause about another character or situation onto an offer/question, as well as generic filler openers like *"need help with anything heavy"*:
+    - ❌ *"Need an extra pair of hands with anything heavy, or did 4A already chase you indoors?"*
+    - ❌ *"Need a hand with anything heavy, or did grumpy 4A already give you the building tour?"*
+    - ❌ *"Need [X], or did [Name] already [Y]?"*
+    - ❌ *"Want [X], or are you [waiting/stuck with Y]?"*
+    - ❌ *"Are you [doing X], or did [Name] [Y]?"*
+  - Ask ONE simple, direct question or make ONE plain statement. Never tack a second witty `"or..."` hook onto the end of a question. On a `retry`, never recycle the same phrasing skeleton with swapped words—write a genuinely fresh beat.
 
 ### 4. Lookback Rule (Emotional Continuity)
 - Always anchor reactions to the lingering emotional atmosphere of preceding turns (lingering awkwardness, residual tension, flustered breathing, averted glances).
